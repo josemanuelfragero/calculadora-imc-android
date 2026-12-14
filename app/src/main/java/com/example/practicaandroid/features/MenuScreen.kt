@@ -37,7 +37,7 @@ fun MenuScreen(onImcSelected: () -> Unit = {}) {
     Scaffold(
         containerColor = Appbackground,
         topBar = {
-        TopAppBar(title = {Text("JoseApi", color = Color.White)},
+        TopAppBar(title = {Text("Calculadora de IMC", color = Color.White)},
             colors = TopAppBarDefaults.topAppBarColors(
             containerColor = Appbackground,
             titleContentColor = Color.White))
@@ -60,20 +60,9 @@ fun MenuScreen(onImcSelected: () -> Unit = {}) {
                     contentColor = Color.White
                 ),
                 onClick = {onImcSelected()}){
-                Text("IMC Calculator", fontSize = 30.sp)
+                Text("Calcular mi IMC", fontSize = 30.sp)
             }
 
-            Button(modifier = Modifier
-                .fillMaxWidth()
-                .padding(40.dp)
-                .height(100.dp),
-                colors = ButtonDefaults.buttonColors(
-              containerColor = BackgroundComponent,
-              contentColor = Color.White
-            ),
-                onClick = {}){
-                Text("Hola Hola")
-            }
 
             Spacer(Modifier.height(100.dp))
         }

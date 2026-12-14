@@ -53,7 +53,7 @@ fun ImcScreen(
     Scaffold(
         containerColor = Appbackground,
         topBar = {
-        TopAppBar(title = {Text("IMC Calculator", fontWeight= FontWeight.Bold, fontSize = 32.sp )},
+        TopAppBar(title = {Text("Calculadora de IMC", fontWeight= FontWeight.Bold, fontSize = 32.sp )},
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = Appbackground,
                 titleContentColor = Color.White,
@@ -80,10 +80,10 @@ fun ImcScreen(
             CounterSelector(
                 weight = weight,
                 onPlusWeightSelected = { weight++ },
-                onMinusWeightSelected = { weight-- },
+                onMinusWeightSelected = { if (weight > 1) weight-- },
                 age = age,
                 onPlusAgeSelected = { age++ },
-                onMinusAgeSelected = { age-- }
+                onMinusAgeSelected = { if (age > 1) age-- }
             )
             Spacer(Modifier.weight(1f))
             Button( modifier = Modifier

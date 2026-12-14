@@ -43,7 +43,7 @@ fun ImcResultScreen(result: Float  = 20f,onBackSelect:()-> Unit){
     Scaffold(
         containerColor = Appbackground,
         topBar = { TopAppBar(
-            title  = {Text("No debes de tomarte esta prueba al pie de la letra", fontSize = 16.sp,color = Color.White)},
+            title  = {Text("Resultado orientativo, no es un diagnóstico médico", fontSize = 16.sp,color = Color.White)},
             colors = TopAppBarDefaults.topAppBarColors(containerColor =Appbackground, titleContentColor = Color.White)
         )
         }
@@ -51,7 +51,7 @@ fun ImcResultScreen(result: Float  = 20f,onBackSelect:()-> Unit){
         paddingValues ->
         Column(modifier = Modifier.fillMaxSize().padding(paddingValues).padding(16.dp)){
 
-            Text("Tu resultado :", fontSize = 40.sp, fontWeight = FontWeight.ExtraBold,color= Color.White)
+            Text("Tu resultado:", fontSize = 40.sp, fontWeight = FontWeight.ExtraBold,color= Color.White)
             Spacer(Modifier.height(32.dp))
             Card(
                 modifier = Modifier.fillMaxWidth().weight(1f)
@@ -83,7 +83,7 @@ fun ImcResultScreen(result: Float  = 20f,onBackSelect:()-> Unit){
 
 fun getImcCategoria(Imc: Float): String{
    return when {
-        Imc <18.5f -> "Bajo paso"
+        Imc <18.5f -> "Bajo peso"
         Imc <25f -> "Normal"
         Imc <30f -> "Sobrepeso"
         else -> "Obesidad"
@@ -93,10 +93,10 @@ fun getImcCategoria(Imc: Float): String{
 
 fun getImcDescripcion(Imc: Float): String{
    return when {
-        Imc <18.5f -> "Estas un poco por debajo de lo recomendado"
-        Imc <25f -> "Estas en el peso optimo "
-        Imc <30f -> "Tienes unos kg de mas,tienes que mirarlo"
-        else -> "Estas muy por encima y es peligordo"
+        Imc <18.5f -> "Estás un poco por debajo del peso recomendado."
+        Imc <25f -> "Estás en tu peso óptimo."
+        Imc <30f -> "Tienes algunos kilos de más. Conviene vigilarlo."
+        else -> "Estás muy por encima de lo recomendado. Consulta con un profesional."
     }
 }
 
