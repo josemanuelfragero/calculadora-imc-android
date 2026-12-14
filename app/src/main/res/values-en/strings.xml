@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PracticaAndroid</string>
+
+    <!-- 1. TEXTO SIMPLE TRADUCIDO -->
+    <string name="titulo_app">Inventory Management</string>
+    <string name="btn_guardar">Save changes</string>
+    <string name="desc_icono_buscar">Search icon</string>
+
+    <!-- 2. TEXTO CON PARÁMETROS DINÁMICOS TRADUCIDO -->
+    <string name="resumen_pedido">Customer: %1$s | Items: %2$d | Total: €%3$.2f</string>
+
+    <!-- 3. MENSAJE DE EVENTO TRADUCIDO -->
+    <string name="msg_guardado_ok">Item saved successfully</string>
+
+    <!-- 4. PLURALES TRADUCIDOS (En inglés solo se usan 'one' y 'other') -->
+    <plurals name="productos_encontrados">
+        <item quantity="one">Found %d product</item>
+        <item quantity="other">Found %d products</item>
+    </plurals>
+
+    <!-- 5. ARRAY DE STRINGS TRADUCIDO -->
+    <string-array name="categorias_array">
+        <item>Electronics</item>
+        <item>Home</item>
+        <item>Sports</item>
+    </string-array>
+</resources>

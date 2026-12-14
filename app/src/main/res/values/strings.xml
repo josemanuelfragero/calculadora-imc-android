@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app (este suele venir ya creado) -->
+    <string name="app_name">PracticaAndroid</string>
+
+    <!-- 1. TEXTO SIMPLE: Para títulos, botones, etiquetas fijas -->
+    <string name="titulo_app">Gestión de Inventario</string>
+    <string name="btn_guardar">Guardar cambios</string>
+    <string name="desc_icono_buscar">Icono de búsqueda</string>
+
+    <!-- 2. TEXTO CON PARÁMETROS DINÁMICOS:
+         %1$s -> Primer parámetro de tipo String (texto)
+         %2$d -> Segundo parámetro de tipo Int (número entero)
+         %3$.2f -> Tercer parámetro de tipo Float/Double con 2 decimales -->
+    <string name="resumen_pedido">Cliente: %1$s | Artículos: %2$d | Total: %3$.2f €</string>
+
+    <!-- 3. TEXTO PARA SNACKBAR O MENSAJES DE EVENTO -->
+    <string name="msg_guardado_ok">Elemento guardado correctamente</string>
+
+    <!-- 4. PLURALES (plurals): Cambia automáticamente según un número (0, 1 o varios) -->
+    <plurals name="productos_encontrados">
+        <item quantity="zero">No se encontraron productos</item>
+        <item quantity="one">Se encontró %d producto</item>
+        <item quantity="other">Se encontraron %d productos</item>
+    </plurals>
+
+    <!-- 5. ARRAY DE STRINGS: Útil para rellenar DropdownMenus o listas fijas -->
+    <string-array name="categorias_array">
+        <item>Electrónica</item>
+        <item>Hogar</item>
+        <item>Deportes</item>
+    </string-array>
+</resources>
